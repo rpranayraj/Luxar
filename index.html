@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JUXAR — Streetwear</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="top-promo">JUXAR STREET DIVISION <span>NEW SEASON — EXPLORE THE COLLECTION</span></div>
+    <header class="header">
+        <a class="logo" href="index.html">JUXAR<span>®</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button">MENU ☰</button>
+        <nav class="nav" id="main-nav">
+            <a href="products.html">SHOP ALL</a>
+            <a href="products.html#new-arrivals">NEW IN</a>
+            <a href="products.html#best-sellers">BEST SELLERS</a>
+            <div class="nav-dropdown"><a href="products.html">CLOTHING ▾</a><div class="dropdown-content"><a href="products.html#tees">Oversized Tees</a><a href="products.html#hoodies">Hoodies</a><a href="products.html#shirts">Streetwear Shirts</a><a href="products.html#pants">Pants</a></div></div>
+            <div class="nav-dropdown"><a href="products.html#accessories">ACCESSORIES ▾</a><div class="dropdown-content"><a href="products.html#spectacles">Spectacles</a><a href="products.html#belts">Belts</a><a href="products.html#rings">Rings</a></div></div>
+            <a href="about.html">OUR STORY</a>
+        </nav>
+        <div class="header-tools"><a href="products.html#search">SEARCH</a><a href="products.html#cart">BAG <span id="cart-count">0</span></a></div>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="images/campaign.svg" alt="JUXAR streetwear campaign artwork">
+            <div class="hero-copy"><p class="eyebrow">THE NEW STREET UNIFORM</p><h1>NOT MADE<br>TO BLEND IN.</h1><a class="outline-button" href="products.html">SHOP THE COLLECTION</a></div>
+        </section>
+
+        <section class="quick-cats">
+            <a href="products.html#tees">TEES</a><a href="products.html#hoodies">HOODIES</a><a href="products.html#pants">PANTS</a><a href="products.html#shirts">SHIRTS</a><a href="products.html#accessories">ACCESSORIES</a>
+        </section>
+
+        <section class="editorial">
+            <div><p class="eyebrow">01 / THE LATEST DROP</p><h2>FRESH FROM<br>THE STREET.</h2><p>New silhouettes. Everyday essentials. The latest JUXAR collection.</p><a class="text-link" href="products.html#new-arrivals">DISCOVER NEW ARRIVALS →</a></div>
+            <img src="images/hoodie.svg" alt="JUXAR hoodie collection artwork">
+        </section>
+
+        <section class="shop-section" id="new-arrivals">
+            <div class="section-top"><div><p class="eyebrow">JUST LANDED</p><h2>NEW ARRIVALS</h2></div><a class="text-link" href="products.html#new-arrivals">VIEW ALL →</a></div>
+            <div class="product-grid home-products">
+                <article class="product-card"><a href="products.html#tees"><img src="images/tee.svg" alt="Essential oversized tee"><p class="category">OVERSIZED TEE</p><h3>Essential Oversized Tee</h3><p class="price">₹1,199</p></a><button class="add-button" data-name="Essential Oversized Tee">ADD TO BAG</button></article>
+                <article class="product-card"><a href="products.html#hoodies"><img src="images/hoodie.svg" alt="Urban core hoodie"><p class="category">HOODIE</p><h3>Urban Core Hoodie</h3><p class="price">₹2,499</p></a><button class="add-button" data-name="Urban Core Hoodie">ADD TO BAG</button></article>
+                <article class="product-card"><a href="products.html#pants"><img src="images/pants.svg" alt="Everyday cargo pants"><p class="category">PANTS</p><h3>Everyday Cargo Pants</h3><p class="price">₹1,999</p></a><button class="add-button" data-name="Everyday Cargo Pants">ADD TO BAG</button></article>
+                <article class="product-card"><a href="products.html#shirts"><img src="images/shirt.svg" alt="After hours shirt"><p class="category">STREET SHIRT</p><h3>After Hours Shirt</h3><p class="price">₹1,499</p></a><button class="add-button" data-name="After Hours Shirt">ADD TO BAG</button></article>
+            </div>
+        </section>
+
+        <section class="campaign-strip"><p class="eyebrow">JUXAR / STREET DIVISION</p><h2>YOUR STYLE.<br>YOUR RULES.</h2><a class="outline-button" href="products.html">EXPLORE JUXAR</a></section>
+
+        <section class="shop-section" id="best-sellers">
+            <div class="section-top"><div><p class="eyebrow">MOST WANTED</p><h2>BEST SELLERS</h2></div><a class="text-link" href="products.html#best-sellers">VIEW ALL →</a></div>
+            <div class="product-grid">
+                <article class="product-card"><a href="products.html#spectacles"><img src="images/glasses.svg" alt="Urban frame spectacles"><p class="category">SPECTACLES</p><h3>Urban Frame</h3><p class="price">₹899</p></a><button class="add-button" data-name="Urban Frame">ADD TO BAG</button></article>
+                <article class="product-card"><a href="products.html#belts"><img src="images/belt.svg" alt="Classic street belt"><p class="category">BELT</p><h3>Classic Street Belt</h3><p class="price">₹799</p></a><button class="add-button" data-name="Classic Street Belt">ADD TO BAG</button></article>
+                <article class="product-card"><a href="products.html#rings"><img src="images/rings.svg" alt="Metal series rings"><p class="category">RINGS</p><h3>Metal Series Rings</h3><p class="price">₹699</p></a><button class="add-button" data-name="Metal Series Rings">ADD TO BAG</button></article>
+                <article class="product-card"><a href="products.html#tees"><img src="images/tee.svg" alt="Relaxed fit tee"><p class="category">OVERSIZED TEE</p><h3>Relaxed Fit Tee</h3><p class="price">₹1,299</p></a><button class="add-button" data-name="Relaxed Fit Tee">ADD TO BAG</button></article>
+            </div>
+        </section>
+
+        <section class="brand-note"><p class="eyebrow">WHO WE ARE</p><h2>BUILT FOR THE EVERYDAY OUTSIDER.</h2><p>JUXAR is a Hyderabad-based streetwear label bringing together oversized fits, everyday clothing and statement accessories.</p><a class="text-link" href="about.html">THE JUXAR STORY →</a></section>
+    </main>
+    <footer class="footer"><div class="footer-main"><div><a class="logo footer-logo" href="index.html">JUXAR®</a><p>Streetwear for your everyday identity.</p></div><div><h4>EXPLORE</h4><a href="products.html">Shop all</a><a href="products.html#new-arrivals">New arrivals</a><a href="products.html#best-sellers">Best sellers</a></div><div><h4>JUXAR</h4><a href="about.html">Our story</a><a href="contact.html">Contact</a><a href="https://www.instagram.com/juxar/" target="_blank">Instagram</a></div><div><h4>NEED HELP?</h4><a href="contact.html">Order enquiries</a><a href="contact.html">Customer support</a></div></div><p class="copyright">© 2026 JUXAR. ALL RIGHTS RESERVED.</p></footer>
+</body>
+</html>
